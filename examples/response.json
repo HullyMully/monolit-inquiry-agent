@@ -1,0 +1,19 @@
+{
+  "request_id": "demo-001",
+  "category": "support",
+  "priority": "urgent",
+  "summary": "После обновления личный кабинет не открывается, появляется ошибка 500. Срочно помогите: сотрудники не могут работать.",
+  "confidence": 0.92,
+  "requires_human": true,
+  "signals": [
+    "support:ошибк",
+    "support:не открывается",
+    "priority:urgent"
+  ],
+  "meta": {
+    "mode": "rule_based",
+    "duration_ms": 0,
+    "degraded": false,
+    "note": null
+  }
+}
